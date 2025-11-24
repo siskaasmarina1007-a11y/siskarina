@@ -1,0 +1,209 @@
+/* Background motif elegan */
+body {
+    margin: 0;
+    padding: 0;
+    background: url=("") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+    color: #fff;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url('background up.avif'); /* ganti dengan file gambar yang sudah kamu siapkan */
+  background-size: cover;       /* menutupi seluruh layar */
+  background-position: center;  /* posisi di tengah */
+  background-repeat: no-repeat; /* tidak diulang */
+  background-attachment: fixed; /* tetap saat scroll */
+}
+
+/* Overlay */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(240, 238, 238, 0.6);
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* Foto pasangan */
+.photo-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-top: 40px;
+}
+.photo-container img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #d4af37;
+    box-shadow: 0 0 20px rgba(212,175,55,0.5);
+}
+
+/* Kotak undangan */
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 40px;
+    background: rgba(97, 92, 92, 0.479);
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 25px rgba(212,175,55,0.4);
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Sparkle emas animasi */
+.sparkle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: url("https://i.ibb.co/hDY7s9Q/sparkle.gif");
+    opacity: 0.18;
+}
+
+.title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: #f3bd0b;
+}
+
+.line {
+    width: 100px;
+    height: 2px;
+    background: #ebc139;
+    margin: 20px auto;
+}
+
+.names {
+    font-size: 2.7rem;
+    font-weight: 600;
+}
+
+/* Countdown */
+.countdown-box {
+    margin: 25px 0;
+}
+#countdown {
+    font-size: 1.3rem;
+    color: #e4bb37;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.details {
+    margin: 30px 10px;
+    line-height: 1.8;
+    font-size: 1.15rem;
+    color: #eee;
+}
+
+.gold {
+    color: #e7be38;
+    font-weight: 600;
+}
+
+/* Tombol Maps */
+.map-btn {
+    display: inline-block;
+    background: #cea41d;
+    color: #000;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 15px;
+    box-shadow: 0 0 15px rgba(212,175,55,0.4);
+    transition: 0.3s;
+}
+/* GALERI PREWEDDING */
+.gallery-section {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    margin: 50px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.gallery-title {
+    font-size: 2rem;
+    color: #dfba40;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+/* Slider container */
+.gallery-slider {
+    display: flex;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    gap: 20px;
+    padding-bottom: 10px;
+}
+
+.gallery-slider::-webkit-scrollbar {
+    height: 8px;
+}
+.gallery-slider::-webkit-scrollbar-thumb {
+    background: #d4af37;
+    border-radius: 10px;
+}
+
+/* Slide */
+.slide {
+    min-width: 80%;
+    scroll-snap-align: center;
+    background: rgba(255,255,255,0.05);
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(212,175,55,0.5);
+}
+
+/* Gambar */
+.slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+{
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #fff0f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.invitation {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+
+.map-btn:hover {
+    background-color: #fff;
+    color: #d34d4d;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 1rem;
+    color: #ccc;
+}
